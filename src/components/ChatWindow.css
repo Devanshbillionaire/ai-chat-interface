@@ -1,0 +1,47 @@
+.chat-window {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  min-height: 0;
+  position: relative;
+  background: var(--bg-surface);
+}
+
+.chat-window__messages {
+  flex: 1;
+  overflow-y: auto;
+  scroll-behavior: smooth;
+  display: flex;
+  flex-direction: column;
+}
+
+.chat-window__spacer {
+  flex: 1;
+  min-height: var(--space-6);
+}
+
+/* ── Scroll to bottom button ──────────────────────────────────────────── */
+
+.chat-window__scroll-btn {
+  position: absolute;
+  bottom: calc(var(--chat-input-height, 120px) + var(--space-4));
+  left: 50%;
+  transform: translateX(-50%);
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+  padding: var(--space-2) var(--space-4);
+  border-radius: var(--radius-full);
+  font-size: 0.8125rem;
+  box-shadow: var(--shadow-md);
+  animation: fadeIn 0.2s ease;
+  z-index: 10;
+  background: var(--bg-elevated);
+  border: 1px solid var(--border-default);
+  color: var(--text-secondary);
+}
+
+.chat-window__scroll-btn:hover {
+  background: var(--bg-card);
+  color: var(--text-primary);
+}

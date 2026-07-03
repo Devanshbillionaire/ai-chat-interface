@@ -1,0 +1,119 @@
+.message {
+  display: flex;
+  gap: var(--space-4);
+  padding: var(--space-5) var(--space-6);
+  align-items: flex-start;
+  max-width: 900px;
+  margin: 0 auto;
+  width: 100%;
+}
+
+.message--user {
+  flex-direction: row-reverse;
+}
+
+.message--user .message__body {
+  align-items: flex-end;
+}
+
+.message__body {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+  flex: 1;
+  min-width: 0;
+}
+
+.message__content {
+  font-size: 0.9375rem;
+  line-height: 1.7;
+}
+
+.message__content--user {
+  background: var(--bg-card);
+  border: 1px solid var(--border-subtle);
+  padding: var(--space-3) var(--space-4);
+  border-radius: var(--radius-xl);
+  border-top-right-radius: var(--radius-sm);
+  max-width: 75%;
+  word-break: break-word;
+  color: var(--text-primary);
+  white-space: pre-wrap;
+}
+
+.message__content--ai {
+  flex: 1;
+}
+
+/* ── Actions ─────────────────────────────────────────────────────────────── */
+
+.message__actions {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+  opacity: 0;
+  transition: opacity var(--transition-fast);
+  flex-wrap: wrap;
+  row-gap: 4px;
+}
+
+.message__actions--visible {
+  opacity: 1;
+}
+
+.message__time {
+  font-size: 0.72rem;
+  color: var(--text-muted);
+  white-space: nowrap;
+}
+
+.message__action-btns {
+  display: flex;
+  align-items: center;
+  gap: var(--space-1);
+}
+
+.message__action-btn {
+  color: var(--text-muted);
+  padding: 4px;
+  width: 28px;
+  height: 28px;
+  border-radius: var(--radius-sm);
+}
+
+.message__action-btn:hover {
+  color: var(--text-primary);
+  background: var(--bg-hover);
+}
+
+.message__action-btn--danger:hover {
+  color: var(--color-error);
+  background: var(--color-error-soft);
+}
+
+.message__stats {
+  font-size: 0.7rem;
+  color: var(--text-muted);
+  margin-left: auto;
+}
+
+/* ── Mobile ──────────────────────────────────────────────────────────────── */
+
+@media (max-width: 640px) {
+  .message {
+    padding: var(--space-4);
+    gap: var(--space-3);
+  }
+
+  .message__content--user {
+    max-width: 90%;
+  }
+
+  .message__actions {
+    opacity: 1;
+  }
+
+  .message__stats {
+    display: none;
+  }
+}

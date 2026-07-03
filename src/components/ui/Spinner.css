@@ -1,0 +1,45 @@
+.spinner {
+  display: inline-block;
+  border-radius: 50%;
+  border-style: solid;
+  border-top-color: transparent;
+  border-right-color: transparent;
+  animation: spin 0.7s linear infinite;
+  flex-shrink: 0;
+}
+
+.spinner--sm {
+  width: 16px;
+  height: 16px;
+  border-width: 2px;
+}
+
+.spinner--md {
+  width: 24px;
+  height: 24px;
+  border-width: 2.5px;
+}
+
+.spinner--lg {
+  width: 36px;
+  height: 36px;
+  border-width: 3px;
+}
+
+.spinner--primary {
+  border-color: var(--accent-primary);
+  border-top-color: transparent;
+  border-right-color: transparent;
+}
+
+.spinner--white {
+  border-color: white;
+  border-top-color: transparent;
+  border-right-color: transparent;
+}
+
+.spinner--muted {
+  border-color: var(--border-default);
+  border-top-color: transparent;
+  border-right-color: transparent;
+}

@@ -1,0 +1,128 @@
+.navbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 var(--space-4);
+  height: 52px;
+  border-bottom: 1px solid var(--border-subtle);
+  background: var(--bg-surface);
+  flex-shrink: 0;
+  gap: var(--space-4);
+  z-index: 10;
+}
+
+.navbar__left {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+  min-width: 0;
+  flex: 1;
+}
+
+.navbar__sidebar-btn {
+  color: var(--text-secondary);
+  flex-shrink: 0;
+}
+
+.navbar__sidebar-btn:hover {
+  color: var(--text-primary);
+}
+
+.navbar__title-wrap {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+  min-width: 0;
+}
+
+.navbar__title {
+  font-size: 0.9375rem;
+  font-weight: 500;
+  color: var(--text-primary);
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  max-width: 300px;
+}
+
+.navbar__brand {
+  font-size: 0.9375rem;
+  font-weight: 700;
+  background: var(--gradient-brand);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.navbar__generating {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  font-size: 0.75rem;
+  color: var(--text-muted);
+  white-space: nowrap;
+}
+
+.navbar__generating-dot {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: var(--accent-primary);
+  animation: pulse 1.2s ease infinite;
+  display: block;
+}
+
+.navbar__right {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+  flex-shrink: 0;
+}
+
+/* ── Status indicator ─────────────────────────────────────────────── */
+
+.navbar__status {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  padding: 3px 8px;
+  border-radius: var(--radius-full);
+  font-size: 0.72rem;
+  font-weight: 500;
+}
+
+.navbar__status--online {
+  color: var(--color-success);
+  background: var(--color-success-soft);
+}
+
+.navbar__status--offline {
+  color: var(--color-error);
+  background: var(--color-error-soft);
+}
+
+.navbar__status-dot {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: currentColor;
+  display: block;
+}
+
+.navbar__status--online .navbar__status-dot {
+  animation: pulse 2s ease infinite;
+}
+
+.navbar__status-label {
+  display: block;
+}
+
+@media (max-width: 480px) {
+  .navbar__status-label {
+    display: none;
+  }
+
+  .navbar__title {
+    max-width: 160px;
+  }
+}
