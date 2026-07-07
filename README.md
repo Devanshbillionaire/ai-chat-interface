@@ -1,8 +1,6 @@
-# AI Chat Interface
+# AI Chat bot
 
 A modern, production-ready AI chat interface built with React + Vite. Designed to feel like ChatGPT meets Claude — dark glassmorphism aesthetic, streaming responses, full conversation management, and a complete settings panel.
-
-![AI Chat Interface](https://via.placeholder.com/1200x630/0d0d0f/7c6ff7?text=AI+Chat+Interface)
 
 ---
 
